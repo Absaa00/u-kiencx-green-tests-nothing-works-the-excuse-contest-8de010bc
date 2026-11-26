@@ -1,0 +1,9 @@
+# r2 ignore rules - excuse contest build
+__pycache__/
+*.py[cod]
+.pytest_cache/
+output/
+entry.txt
+*.log
+.DS_Store
+.venv/
